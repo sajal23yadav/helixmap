@@ -1,0 +1,76 @@
+### 1. Real reads: two S. aureus isolates
+== ERR044595
+indexed 2,814,816 bases in 1.5 s; index 2.6 MB (plain suffix array: 11.3 MB)
+2,000,000 reads in 96.7 s (20,687 reads/s, 1 threads): 90.62% mapped, 85.92% in proper pairs, 30,052 mates rescued, 3,418 DP cells per read, fragment length 227 (30-640)
+indexed 2,814,816 bases in 1.2 s; index 2.6 MB (plain suffix array: 11.3 MB)
+2,000,000 reads in 58.6 s (34,158 reads/s, 2 threads): 90.62% mapped, 85.92% in proper pairs, 30,052 mates rescued, 3,418 DP cells per read, fragment length 227 (30-640)
+bwa mem, 1 thread(s): 47.436286835 s
+bwa mem, 2 thread(s): 30.297615958 s
+2,000,000 reads. mapped: ours 90.62%, other 90.73%
+of 1,788,402 reads the other places confidently (MAPQ>=20): same place 99.658%, unmapped by us 0.253%
+both confident: 1,783,110 reads, same place 99.9319%
+34,809 SNPs, 578 indels
+SNPs   ours 34,809  reference 35,832  shared 34,433  precision 0.9892  recall 0.9610  F1 0.9749
+indels ours    578  reference    508  shared    470  precision 0.8131  recall 0.9252  F1 0.8656
+resistance genes (all reads, with or without a mate):
+indexed 7,729,218 bases in 5.1 s; index 7.2 MB (plain suffix array: 30.9 MB)
+blaI_of_Z        NG_047499.1      breadth  99.2%  depth   81.0x  identity  97.55%  BETA-LACTAM
+mecA             NG_047937.1      breadth 100.0%  depth   57.9x  identity  99.95%  METHICILLIN
+== ERR064912
+843,191 pairs written, 156,809 positions were out of step, 313,618 reads without a mate kept apart, at most 313,618 reads held in memory
+indexed 2,814,816 bases in 1.4 s; index 2.6 MB (plain suffix array: 11.3 MB)
+1,686,382 reads in 73.4 s (22,963 reads/s, 1 threads): 94.33% mapped, 90.84% in proper pairs, 15,136 mates rescued, 2,465 DP cells per read, fragment length 236 (30-614)
+indexed 2,814,816 bases in 1.5 s; index 2.6 MB (plain suffix array: 11.3 MB)
+1,686,382 reads in 43.4 s (38,855 reads/s, 2 threads): 94.33% mapped, 90.84% in proper pairs, 15,136 mates rescued, 2,465 DP cells per read, fragment length 236 (30-614)
+bwa mem, 1 thread(s): 38.322740176 s
+bwa mem, 2 thread(s): 23.740662505 s
+1,686,382 reads. mapped: ours 94.33%, other 94.40%
+of 1,565,774 reads the other places confidently (MAPQ>=20): same place 99.804%, unmapped by us 0.108%
+both confident: 1,563,314 reads, same place 99.9362%
+21,430 SNPs, 408 indels
+SNPs   ours 21,430  reference 22,150  shared 21,225  precision 0.9904  recall 0.9582  F1 0.9741
+indels ours    408  reference    387  shared    351  precision 0.8603  recall 0.9070  F1 0.8830
+resistance genes (all reads, with or without a mate):
+indexed 7,729,218 bases in 3.6 s; index 7.2 MB (plain suffix array: 30.9 MB)
+ant(6)-Ia        NG_047393.1      breadth 100.0%  depth   28.4x  identity  99.78%  STREPTOMYCIN
+ant(9)-Ia        NG_047397.1      breadth 100.0%  depth   52.0x  identity  99.60%  SPECTINOMYCIN
+aph(3')-IIIa     NG_047418.1      breadth 100.0%  depth   25.2x  identity  99.76%  AMIKACIN;KANAMYCIN
+blaI_of_Z        NG_047499.1      breadth 100.0%  depth   21.1x  identity  99.81%  BETA-LACTAM
+blaPC1           NG_052065.1      breadth  95.5%  depth   19.8x  identity  99.82%  BETA-LACTAM
+blaR1            NG_047539.1      breadth  99.9%  depth   23.0x  identity  99.81%  BETA-LACTAM
+dfrS1            NG_077973.1      breadth 100.0%  depth   30.5x  identity  99.73%  TRIMETHOPRIM
+erm(A)           NG_047789.1      breadth 100.0%  depth   50.3x  identity  99.82%  AZITHROMYCIN;CLARITHROMYCIN;CLINDAMYCIN;ERYTHROMYCIN;TELITHROMYCIN
+fosB_gen         NG_065844.1      breadth 100.0%  depth   49.9x  identity  99.57%  FOSFOMYCIN
+mecA             NG_047937.1      breadth 100.0%  depth   29.1x  identity  99.71%  METHICILLIN
+mecI_of_mecA     NG_055650.1      breadth 100.0%  depth   24.0x  identity  99.52%  METHICILLIN
+mecR1            NG_051163.1      breadth 100.0%  depth   26.9x  identity  99.82%  METHICILLIN
+sat4             NG_048072.1      breadth 100.0%  depth   21.1x  identity  99.77%  STREPTOTHRICIN
+tet(M)           NG_048252.1      breadth 100.0%  depth   26.9x  identity  99.79%  TETRACYCLINE
+### 2. Simulated reads with a known answer
+indexed 2,814,816 bases in 1.2 s; index 2.6 MB (plain suffix array: 11.3 MB)
+1,000,000 reads in 11.5 s (87,241 reads/s, 2 threads): 100.00% mapped, 100.00% in proper pairs, 109 mates rescued, 277 DP cells per read, fragment length 251 (72-429)
+HelixMap:
+1,000,000 reads: 100.000% mapped, 98.105% at the right place; MAPQ>=20: 97.574% of reads, 11 wrong (0.00113%)
+   MAPQ  0+:     5,329 right  18,933 wrong
+   MAPQ 10+:         0 right       0 wrong
+   MAPQ 20+:       623 right       7 wrong
+   MAPQ 30+:        46 right       0 wrong
+   MAPQ 40+:     3,088 right       1 wrong
+   MAPQ 50+:       818 right       0 wrong
+   MAPQ 60+:   971,150 right       3 wrong
+BWA:
+1,000,000 reads: 100.000% mapped, 98.082% at the right place; MAPQ>=20: 97.553% of reads, 0 wrong (0.00000%)
+   MAPQ  0+:     5,158 right  19,176 wrong
+   MAPQ 10+:       128 right       5 wrong
+   MAPQ 20+:       801 right       0 wrong
+   MAPQ 30+:       161 right       0 wrong
+   MAPQ 40+:     3,550 right       0 wrong
+   MAPQ 50+:     2,145 right       0 wrong
+   MAPQ 60+:   968,876 right       0 wrong
+13,546 SNPs, 1,376 indels
+HelixMap against the truth:
+SNPs   ours 13,546  reference 13,882  shared 13,529  precision 0.9987  recall 0.9746  F1 0.9865
+indels ours  1,376  reference  1,425  shared  1,360  precision 0.9884  recall 0.9544  F1 0.9711
+BWA + bcftools against the truth:
+SNPs   ours 13,572  reference 13,882  shared 13,564  precision 0.9994  recall 0.9771  F1 0.9881
+indels ours  1,384  reference  1,425  shared  1,367  precision 0.9877  recall 0.9593  F1 0.9733

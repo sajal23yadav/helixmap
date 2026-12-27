@@ -1,0 +1,14 @@
+ant(6)-Ia        NG_047393.1      breadth 100.0%  depth   28.4x  identity  99.78%  STREPTOMYCIN
+ant(9)-Ia        NG_047397.1      breadth 100.0%  depth   52.0x  identity  99.60%  SPECTINOMYCIN
+aph(3')-IIIa     NG_047418.1      breadth 100.0%  depth   25.2x  identity  99.76%  AMIKACIN;KANAMYCIN
+blaI_of_Z        NG_047499.1      breadth 100.0%  depth   21.1x  identity  99.81%  BETA-LACTAM
+blaPC1           NG_052065.1      breadth  95.5%  depth   19.8x  identity  99.82%  BETA-LACTAM
+blaR1            NG_047539.1      breadth  99.9%  depth   23.0x  identity  99.81%  BETA-LACTAM
+dfrS1            NG_077973.1      breadth 100.0%  depth   30.5x  identity  99.73%  TRIMETHOPRIM
+erm(A)           NG_047789.1      breadth 100.0%  depth   50.3x  identity  99.82%  AZITHROMYCIN;CLARITHROMYCIN;CLINDAMYCIN;ERYTHROMYCIN;TELITHROMYCIN
+fosB_gen         NG_065844.1      breadth 100.0%  depth   49.9x  identity  99.57%  FOSFOMYCIN
+mecA             NG_047937.1      breadth 100.0%  depth   29.1x  identity  99.71%  METHICILLIN
+mecI_of_mecA     NG_055650.1      breadth 100.0%  depth   24.0x  identity  99.52%  METHICILLIN
+mecR1            NG_051163.1      breadth 100.0%  depth   26.9x  identity  99.82%  METHICILLIN
+sat4             NG_048072.1      breadth 100.0%  depth   21.1x  identity  99.77%  STREPTOTHRICIN
+tet(M)           NG_048252.1      breadth 100.0%  depth   26.9x  identity  99.79%  TETRACYCLINE

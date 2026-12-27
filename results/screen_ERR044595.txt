@@ -1,0 +1,2 @@
+blaI_of_Z        NG_047499.1      breadth  99.2%  depth   81.0x  identity  97.55%  BETA-LACTAM
+mecA             NG_047937.1      breadth 100.0%  depth   57.9x  identity  99.95%  METHICILLIN
